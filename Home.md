@@ -18,6 +18,6 @@ Welcome to the DigiBP-ALBULA wiki!
 
 <img src="https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG" alt="Smiley face" height="600" width="800">
 
-* writing next.....
+* writing next..... [Text with link](www.fhnw.ch)
 
        
