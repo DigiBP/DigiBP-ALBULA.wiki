@@ -16,6 +16,8 @@ Welcome to the DigiBP-ALBULA wiki!
 * Summary & Outlooks
 
 
-<img src="https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG" alt="Smiley face" height="42" width="42">
+<img src="https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG" alt="Smiley face" height="600" width="800">
+
+* writing next.....
 
        
