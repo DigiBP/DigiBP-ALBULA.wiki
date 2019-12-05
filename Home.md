@@ -2,7 +2,7 @@ Welcome to the DigiBP-ALBULA wiki!
 
 ## Project Name: Modernisation of Childbirth Process (Homebutton?)
 * [Project Description and Benefit](Project-Description-and-Benefit)
-* Project Team – Roles & Responsibilities (how can I link to a photo?)
+* [Project Team – Roles & Responsibilities](Project-Team-–-Roles-&-Responsibilities)
 * Project Scope 
 * Out of Project Scope 
 * Business Process 
