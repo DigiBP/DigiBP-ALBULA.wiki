@@ -1,6 +1,6 @@
 Welcome to the DigiBP-ALBULA wiki!
 
-## Project Name: Modernisation of Childbirth Process (Homebutton?)
+## Project Name: Modernisation of Childbirth Process 
 * [Project Description and Benefit](Project-Description-and-Benefit)
 * [Project Team – Roles & Responsibilities](Project-Team-–-Roles-&-Responsibilities)
 * [Project Scope](Project-Scope) 
@@ -8,8 +8,8 @@ Welcome to the DigiBP-ALBULA wiki!
 * Business Process 
     * As Is Process
     * To Be Process
-               * Registration Process (how can I link to the processes?)
-               * Birth Giving Process
+        * Registration Process 
+        * Birth Giving Process
 * Decision Making Notation
 * Enabling Technologies
     * Chatbot
