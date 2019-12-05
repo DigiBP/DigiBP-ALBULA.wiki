@@ -14,7 +14,7 @@ Welcome to the DigiBP-ALBULA wiki!
 * Enabling Technologies
     * Chatbot
     * Face Recognition
-* Project Milestones 
+* [Project Milestones](Project-Milestones)
 * Summary & Outlooks
 
 
