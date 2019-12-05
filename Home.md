@@ -8,8 +8,8 @@ Welcome to the DigiBP-ALBULA wiki!
 * Business Process 
     * As Is Process
     * To Be Process
-            * Registration Process (how can I link to the processes?)
-            * Birth Giving Process
+               * Registration Process (how can I link to the processes?)
+               * Birth Giving Process
 * Decision Making Notation
 * Enabling Technologies
     * Chatbot
