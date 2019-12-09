@@ -4,3 +4,6 @@ Also, when the labor starts the pregnant women arrive at the hospital a seamless
 
 For women who choose to pursue a traditional birth giving they are giving the option not to upload a photo when registering using chatbot. When they arrive at the hospital they will follow the traditional path which is not part of the project scope.
 
+<img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/As%20Is.png">
+
+[Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
