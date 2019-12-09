@@ -1,10 +1,5 @@
-Initially the team designed one to be business process to cover the registration and the actual labor processes. However, there is a fair amount of time between the completion of registration and the actual labor start. This could be days or weeks. In order to improve the process logic the team finally split the original process into two separate processes:
+The team first started with modelling the as it process to understand some of the challenges along the process in accordence with patients needs. As next, the team designed to be processes and improved in several iterations to achieve business logic and process flexibility. 
 
-- registration process: pregnant women can register themselves for labor
-- birth process: the actual giving birth process
-
-The biggest advantage of having two separate processes is the modularity. The processes can be applied chronologically for the project purpose. At a later point the registration module can be applied for any hospital registration with some potential minor adaptation if required. 
-
-In the following subsections we would like to show you the two separate to be processes and the as it process.
+In the following subsection we would like to explain you the as is and the to be processes each with photos of the processes.
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
