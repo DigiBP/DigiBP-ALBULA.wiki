@@ -11,9 +11,7 @@ The team members work jointly on each package with dedicated individual tasks wi
 
 For role description please see below:
  
-Guimaräes Marco 	Project Manager, business process & new technology expert
-Joye Samuel	        business process & new technology expert
-Li Ruomei 	        business process & new technology expert
+https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/Role%20Responsibility.png
 
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
