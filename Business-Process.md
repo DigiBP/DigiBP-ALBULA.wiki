@@ -5,6 +5,6 @@ Initially the team designed one to be business process to cover the registration
 
 The biggest advantage of having two separate processes is the modularity. The processes can be applied chronologically for the project purpose. At a later point the registration module can be applied for any hospital registration with some potential minor adaptation if required. 
 
-In the following subsections we would like to show you the two processes.
+In the following subsections we would like to show you the two separate to be processes and the as it process.
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
