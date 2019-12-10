@@ -13,7 +13,7 @@ Welcome to the DigiBP-ALBULA wiki!
     * Chatbot
     * Face Recognition
 * [Project Milestones](Project-Milestones)
-* Summary & Outlooks
+* [Summary & Outlooks](Summary-&-Outlooks)
 
 
 <img src="https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG" alt="Smiley face" height="600" width="800">
