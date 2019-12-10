@@ -4,4 +4,5 @@ After literature review the team decided to apply the most impactful criteria ag
 
 <img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/DMN.png">
 
+
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
