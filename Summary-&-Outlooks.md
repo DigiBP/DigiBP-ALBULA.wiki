@@ -1,0 +1,5 @@
+Giving birth is a wonderful life event, but could be stressful, regardless for women who become mothers for the first time or already have birth experience. Therefore, it is important to improve the total user experience by creating seamless process from the selection of hospital until exit the hospital with the baby. The project aims to make the journey more pleasant. To achieve the goal process automation, face recognition and chatbots will be implemented along the process. 
+
+Currently appointment booking takes place on Dialog Flow. The system assumes that the appointment required by the patient is always available, which might not be the case in a real world setting. Therefore, an upgrade in the second wave of the project could be checking the availability before confirming the appointment. In addition, providing more flexibility at appointment booking for instance showing all the available time slots, so that the patients can book the desired ones.
+
+The project team would like to express their sincere thanks to all tutors and their value feedbacks on the project, which helped them in great deal to improve and learn.
