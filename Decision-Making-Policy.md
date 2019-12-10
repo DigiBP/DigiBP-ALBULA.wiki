@@ -1,0 +1,4 @@
+The assessment of the pregnancy pathway takes place in a check up appointment with a midwife with the potential involvement of an obstetrician for any further clarifications. The aim of the assessment is to assess the risk level of the birth before actual labor, so that the correct stuff will be assigned to lead the birth process. 
+
+After literature review the team decided to apply the most impactful criteria age, hypertension, diabetes and BMI as assessment criteria for the assessment. Based on the patients' data input the outcome of the assessment is either ob obstetrician led (red path) with increased risk level or midwife led (green path) birth giving process. The hit policy applied to the pregnancy pathway decision table A - any hit policy. The decision table is tested using Camunda Simulator to ensure functionality. After testing the table is integrated into the registration business process.
+
