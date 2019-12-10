@@ -8,7 +8,7 @@ Welcome to the DigiBP-ALBULA wiki!
 * [Business Process](Business-Process) 
     * [As Is Process](As-Is-Process)
     * [To Be Process](To-Be-Processes)
-* [Decision Making Notation](Decision Making Processes)
+* [Decision Making Notation](Decision Making Notation)
 * Enabling Technologies
     * Chatbot
     * Face Recognition
