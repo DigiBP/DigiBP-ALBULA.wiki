@@ -10,7 +10,7 @@ Welcome to the DigiBP-ALBULA wiki!
     * [To Be Process](To-Be-Processes)
 * [Decision Making Notation](Decision-Making-Notation)
 * [Enabling Technologies](Enabling-Technologies)
-    * [Chatbot](Chatbot)
+    * [Chatbot - Dialogflow](Chatbot---Dialogflow)
     * [Face Recognition](Face-Recognition)
 * [Project Milestones](Project-Milestones)
 * [Summary & Outlooks](Summary-&-Outlooks)
