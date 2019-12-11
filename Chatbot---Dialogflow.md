@@ -9,4 +9,3 @@ To get help on how to use Dialogflow please [click here](https://dialogflow.com/
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
 
-[Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
