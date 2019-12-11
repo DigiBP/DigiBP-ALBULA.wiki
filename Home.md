@@ -9,9 +9,9 @@ Welcome to the DigiBP-ALBULA wiki!
     * [As Is Process](As-Is-Process)
     * [To Be Process](To-Be-Processes)
 * [Decision Making Notation](Decision-Making-Notation)
-* Enabling Technologies
-    * Chatbot
-    * Face Recognition
+* [Enabling Technologies](Enabling-Technologies)
+    * [Chatbot](Chatbot)
+    * [Face Recognition](Face-Recognition)
 * [Project Milestones](Project-Milestones)
 * [Summary & Outlooks](Summary-&-Outlooks)
 
