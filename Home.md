@@ -1,6 +1,6 @@
 Welcome to the DigiBP-ALBULA wiki!
 
-<img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/logo.png.html">
+<img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/logo.png" height="350" width="400">
 
 ## Project Name: Modernisation of Childbirth Process 
 * [Project Description and Benefits](Project-Description-and-Benefits)
