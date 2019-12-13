@@ -14,5 +14,6 @@ Close to the labor pregnant women have the option to register for the birth use 
 
 Birth giving process
 <a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Giving.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Giving.png"/></a>
+On the Labor Day the women who choose to have face recognition service arrive at the hospital. Their faces will be taken by a camera at the entrance. They are informed about the location and the usage of the camera in the assessment appointment. After face detection, the system will recognise if the patients belong to green or red pathway. An alert mail will be sent to midwife and nurse, if green pathway. In case of red pathway, an alert email is sent to obstetrician, midwife and nurses. A nurse will go to pick the patient up and prepare her for the birth. Another nurse will prepare the room and equipments. In case red path doctor, midwife, nurses and patient will meet in the birth room to assist her with birth. Hopefully, soon we will hear the first cry of a new life. 
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
