@@ -1,10 +1,5 @@
-Text needs to be edited!!!
+For the Face Recognition part of the service, we have a very simple html page just accessing the Webcam. Then we have a js script that when run with node js as in "node spreadsheet.js" will download images from the "patients" of the hospital every minute (this can be easily changed). The other script "script.js" is loaded with the html and is doing multiple tasks. First we use the face api from https://github.com/justadudewhohacks/face-api.js/ where models trained on ~14K images are available. From those we use the "TinyFaceDetector" as it is faster, smaller and less resource consuming than other variants. With another pre-trained model, we compute 68 Point Face Landmarks for faces in our database (googlesheets in this case) and we push them to a vector. With the camera we then compute 68 Point Face Landmarks of a face that appears, and compare it with all the stored Faces in the vector. We then retrieve the name of the person of the most similar one, and show it with a square indicating the borders of the face. The algorithm checks for faces in front of the webcam every 100ms. 
 
-
-I used this library for the face recognition: https://github.com/justadudewhohacks/face-api.js/
-Then I used this static face recognition: https://github.com/WebDevSimplified/Face-Recognition-JavaScript
-and this real life sentiment analysis: https://github.com/WebDevSimplified/Face-Detection-JavaScript
-To create the one we have real time face recognition
-
+For the implementation we used this idea https://github.com/WebDevSimplified/Face-Recognition-JavaScript in combination with the face api and this real life sentiment analysis: https://github.com/WebDevSimplified/Face-Detection-JavaScript to create a real time face recognition with access to a database. 
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
