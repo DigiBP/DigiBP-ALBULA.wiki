@@ -6,7 +6,7 @@ The biggest advantage of having two separate processes is the modularity. The pr
 
 In the following subsections we would like to show you the two separate to be processes and the as it process.
 
-<img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png">
+<a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png" alt="To-Be-Registration"/></a>
 
 <a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/As%20Is.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/As%20Is.png" alt="As-Is-Process"/></a>
 
