@@ -9,7 +9,8 @@ We would like to show you the to be processes with a process description:
 
 Registration process
 <a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png" alt="To-Be-Registration"/></a>
-The...
+Close to the labor pregnant women have the option to register for the birth use Dialogflow in Facebook, a conversation with the chatbot will take place including recording key information for making an assessment appointment, the receptionist will check if the information required for the appointment making is complete. If that is the case, they will get an appointment. If not, the receptionist will follow up with the patients by calling them until the information is complete for making appointment. On the appointment day pregnant women will come to the hospital to meet a midwife face to face to do some check up, talk about the birth plan and do the assessment of the birth pathway. The midwife will measure the blood pressure (systolic and diastolic), blood sugar level for diabetes, read age and the BMI values which is calculated after the chatbot conversation by the system. Based on the results the system will indicate the pathway, either obstetrician (red) or midwife led (green) pathway. If green pathway, the birth plan will be stored after the appointment. If red pathway, the midwife will call an available obstetrician to join the assessment meeting to make sure that all the potential issues and concerns from the patients are addressed accordingly. 
+
 
 Birth giving process
 <a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Giving.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Giving.png"/></a>
