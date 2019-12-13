@@ -8,8 +8,6 @@ In the following subsections we would like to show you the two separate to be pr
 
 <a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png" alt="To-Be-Registration"/></a>
 
-<a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/As%20Is.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/As%20Is.png" alt="As-Is-Process"/></a>
-
-<a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Process.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Process.png"/></a>
+<a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Giving.png.png"><img src="https://https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Giving.png"/></a>
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
