@@ -8,6 +8,8 @@ In the following subsections we would like to show you the two separate to be pr
 
 <img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Registration.png">
 
+<a href="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/As%20Is.png"><img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/As%20Is.png" alt="As-Is-Process"/></a>
+
 <img src="https://github.com/DigiBP/DigiBP-ALBULA/blob/master/src/main/image/To%20Be%20Birth%20Process.png">
 
 [Home](https://github.com/DigiBP/DigiBP-ALBULA/wiki)
